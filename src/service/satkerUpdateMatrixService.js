@@ -1,6 +1,6 @@
 import { mkdir } from "fs/promises";
 import path from "path";
-import XLSX from "xlsx";
+import XLSX from '../utils/xlsx.js';
 import { getUsersSocialByClient, getClientsByRole } from "../model/userModel.js";
 import { findClientById } from "./clientService.js";
 import { getSatkerDspCount } from "../data/satkerDspMap.js";

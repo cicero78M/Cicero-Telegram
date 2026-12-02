@@ -1,6 +1,6 @@
 import { mkdir } from 'fs/promises';
 import path from 'path';
-import XLSX from 'xlsx';
+import XLSX from '../utils/xlsx.js';
 import { getRekapLikesByClient } from '../model/instaLikeModel.js';
 
 const MONTH_NAMES_ID = [

@@ -1,6 +1,6 @@
 import { mkdir, readFile, unlink } from "fs/promises";
 import path, { basename } from "path";
-import XLSX from "xlsx";
+import XLSX from '../utils/xlsx.js';
 import { getRekapKomentarByClient } from "../model/tiktokCommentModel.js";
 import { getUsersByClient } from "../model/userModel.js";
 import { formatNama } from "../utils/utilsHelper.js";

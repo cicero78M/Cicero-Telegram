@@ -1,4 +1,4 @@
-import * as XLSX from 'xlsx';
+import XLSX from '../utils/xlsx.js';
 
 export function generateExcelBuffer(rows) {
   const worksheet = XLSX.utils.json_to_sheet(rows);

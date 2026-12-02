@@ -1,6 +1,6 @@
 import { jest } from '@jest/globals';
 import { unlink } from 'fs/promises';
-import XLSX from 'xlsx';
+import XLSX from '../src/utils/xlsx.js';
 
 const mockGetRekapKomentarByClient = jest.fn();
 
